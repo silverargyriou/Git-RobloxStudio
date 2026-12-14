@@ -32,7 +32,7 @@ app.post("/get_code", (request, response) => {
   if (typeof action !== "string") {
     return response.status(400).json({
       ok: false,
-      error: "Missing source string"
+      error: "Source is missing."
     })
   }
 
@@ -43,7 +43,7 @@ app.post("/get_code", (request, response) => {
   })
 })
 
-app.listen(PORT, "0.0.0.0", MAX_REQUESTS, (error) => {
+app.listen(PORT, "localhost", MAX_REQUESTS, (error) => {
   if (error) {
     console.error("Failed to start the server.")
   }
